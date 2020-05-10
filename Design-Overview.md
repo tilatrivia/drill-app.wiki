@@ -1,6 +1,4 @@
-# *Unnamed* Drill App - Design Overview
-
-## Contents
+# Contents
 * [Contents](https://github.com/tilatrivia/drill-app/tree/master/DESIGN#contents "Jump to Contents")
 * [Overview](https://github.com/tilatrivia/drill-app/tree/master/DESIGN#overview "Jump to Overview")
 * [Specification](https://github.com/tilatrivia/drill-app/tree/master/DESIGN#specification "Jump to Specification")
@@ -17,15 +15,15 @@
     * [Interactions](https://github.com/tilatrivia/drill-app/tree/master/DESIGN#interations "Jump to Interactions")
 
 
-## Overview
+# Overview
 Designed and built by Truman Kautzman
 
 This application is for the designing and gereration of marching drill charts for distribution to performers and instructors. It is centered on a what-you-see-is-what-you get chart editor and can render transitions between charts to aid in design. The app's workflow should allow for maximum expression by providing ample tools and customizability without cluttering the editor.
 
 
-## Specification
+# Specification
 
-### Name
+## Name
 In order to make the software feel more ubiquitus and sleek a one or maybe two word name would be best. Something that suggests the higher quality of work that can be done with the software.
 
 Ideas:
@@ -33,7 +31,7 @@ Ideas:
 * Keyset
 * Keystep
 
-### Features
+## Features
 The goals of this app are to help the user, a drill designer, create the drill that they would like to, consider it's contribution to the music, assess performability, and create deliverables that effectively relay the designer's vision. Further developments could allow for colaboration on more aspects of a show.
 
 __Create Drill__
@@ -58,17 +56,17 @@ __Create Deliverables__
 
 
 
-## Implementation
+# Implementation
 
-### Technologies
+## Technologies
 
-### Components
+## Components
 
-#### GUI
-#### Performers
-#### Editor
-#### Tools
-#### Playback
+### GUI
+### Performers
+### Editor
+### Tools
+### Playback
 
-### Interactions
+## Interactions
 
